@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adebowale Samuel Ajiboye — Graphic Designer & Creative Director</title>
+    <meta name="description" content="Portfolio of Adebowale Samuel Ajiboye — Graphic Designer, Brand Strategist, and UI/UX Designer specializing in branding, packaging, and digital design.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <div class="loader-line"></div>
+            <span class="loader-text">AJIBOYE</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <a href="#" class="nav-logo" id="navLogo">S<span class="accent">.</span>A</a>
+        <div class="nav-links" id="navLinks">
+            <a href="#about" class="nav-link" data-index="01">About</a>
+            <a href="#work" class="nav-link" data-index="02">Work</a>
+            <a href="#experience" class="nav-link" data-index="03">Experience</a>
+            <a href="#skills" class="nav-link" data-index="04">Skills</a>
+            <a href="#education" class="nav-link" data-index="05">Education</a>
+            <a href="#contact" class="nav-link" data-index="06">Contact</a>
+        </div>
+        <button class="nav-menu-btn" id="menuBtn" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-links">
+            <a href="#about" class="mobile-link" data-index="01">About</a>
+            <a href="#work" class="mobile-link" data-index="02">Work</a>
+            <a href="#experience" class="mobile-link" data-index="03">Experience</a>
+            <a href="#skills" class="mobile-link" data-index="04">Skills</a>
+            <a href="#education" class="mobile-link" data-index="05">Education</a>
+            <a href="#contact" class="mobile-link" data-index="06">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-text" aria-hidden="true">DESIGN</div>
+        <div class="hero-content">
+            <div class="hero-tag">
+                <span class="tag-line"></span>
+                <span class="tag-text">Graphic Designer & Creative Director</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line" data-delay="0">
+                    <span class="title-word">Adebowale</span>
+                </span>
+                <span class="title-line" data-delay="1">
+                    <span class="title-word">Samuel</span>
+                    <span class="title-word outline">Ajiboye</span>
+                </span>
+            </h1>
+            <p class="hero-subtitle">Crafting visual stories that speak louder than words — where engineering precision meets creative vision.</p>
+            <div class="hero-cta">
+                <a href="#work" class="btn btn-primary" id="heroCtaBtn">
+                    <span>View Work</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-ghost" id="heroContactBtn">Let's Talk</a>
+            </div>
+        </div>
+        <div class="hero-image-wrapper">
+            <div class="hero-image-frame">
+                <img src="assets/profile.jpg" alt="Adebowale Samuel Ajiboye" class="hero-image" id="heroImage">
+            </div>
+            <div class="hero-image-badge">
+                <span class="badge-number">5+</span>
+                <span class="badge-text">Years of<br>Experience</span>
+            </div>
+        </div>
+        <div class="hero-scroll" id="heroScroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+            <span>BRANDING</span><span class="marquee-dot">✦</span>
+            <span>UI/UX</span><span class="marquee-dot">✦</span>
+            <span>PACKAGING</span><span class="marquee-dot">✦</span>
+            <span>TYPOGRAPHY</span><span class="marquee-dot">✦</span>
+            <span>LOGO DESIGN</span><span class="marquee-dot">✦</span>
+            <span>PRINT</span><span class="marquee-dot">✦</span>
+            <span>SOCIAL MEDIA</span><span class="marquee-dot">✦</span>
+            <span>BRANDING</span><span class="marquee-dot">✦</span>
+            <span>UI/UX</span><span class="marquee-dot">✦</span>
+            <span>PACKAGING</span><span class="marquee-dot">✦</span>
+            <span>TYPOGRAPHY</span><span class="marquee-dot">✦</span>
+            <span>LOGO DESIGN</span><span class="marquee-dot">✦</span>
+            <span>PRINT</span><span class="marquee-dot">✦</span>
+            <span>SOCIAL MEDIA</span><span class="marquee-dot">✦</span>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-label" data-reveal>
+                <span class="label-index">01</span>
+                <span class="label-line"></span>
+                <span class="label-text">About</span>
+            </div>
+            <div class="about-grid">
+                <div class="about-content" data-reveal>
+                    <h2 class="section-title">I don't just design —<br><span class="accent">I engineer experiences.</span></h2>
+                    <p class="about-text">
+                        With a unique blend of engineering discipline and creative artistry, I bring a methodical approach to visual design that few can match. Holding a B.Eng in Mechanical Engineering from FUTMINNA and currently pursuing an MBA, I bridge the gap between technical precision and artistic expression.
+                    </p>
+                    <p class="about-text">
+                        From brand identities that tell compelling stories to UI/UX designs that put users first — every pixel serves a purpose. My work spans across healthcare, agriculture, fintech, and enterprise software, delivering solutions that are both beautiful and functional.
+                    </p>
+                </div>
+                <div class="about-stats" data-reveal>
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="50">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Projects Delivered</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="20">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Brands Crafted</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="5">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Industries Served</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="15">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section class="section work" id="work">
+        <div class="container">
+            <div class="section-label" data-reveal>
+                <span class="label-index">02</span>
+                <span class="label-line"></span>
+                <span class="label-text">Selected Work</span>
+            </div>
+            <div class="work-header">
+                <h2 class="section-title work-title" data-reveal>Featured <span class="accent">Projects</span></h2>
+                <div class="work-filters" data-reveal>
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="branding">Branding</button>
+                    <button class="filter-btn" data-filter="uiux">UI/UX Design</button>
+                    <button class="filter-btn" data-filter="engineering">Engineering</button>
+                    <button class="filter-btn" data-filter="digital">Digital & Social</button>
+                </div>
+            </div>
+        </div>
+        <div class="work-grid">
+            <article class="work-card" data-reveal data-category="branding" id="workCard1">
+                <div class="work-card-image">
+                    <img src="assets/project-branding.png" alt="Brand Identity Design Project" loading="lazy">
+                    <div class="work-card-overlay">
+                        <span class="overlay-text">View Project</span>
+                    </div>
+                </div>
+                <div class="work-card-info">
+                    <div class="work-card-tags">
+                        <span>Branding</span>
+                        <span>Identity</span>
+                        <span>Print</span>
+                    </div>
+                    <h3 class="work-card-title">Brand Identity Systems</h3>
+                    <p class="work-card-desc">Complete brand identity design including logo, business cards, letterhead, and brand guidelines for enterprise clients.</p>
+                </div>
+            </article>
+            <article class="work-card" data-reveal data-category="branding" id="workCard2">
+                <div class="work-card-image">
+                    <img src="assets/project-packaging.png" alt="Packaging Design Project" loading="lazy">
+                    <div class="work-card-overlay">
+                        <span class="overlay-text">View Project</span>
+                    </div>
+                </div>
+                <div class="work-card-info">
+                    <div class="work-card-tags">
+                        <span>Packaging</span>
+                        <span>Product</span>
+                        <span>WakaFoods</span>
+                    </div>
+                    <h3 class="work-card-title">Product Packaging Design</h3>
+                    <p class="work-card-desc">Premium food packaging design for WakaFoods NG — creating shelf-stopping visuals that drive consumer engagement.</p>
+                </div>
+            </article>
+            <article class="work-card" data-reveal data-category="uiux" id="workCard3">
+                <div class="work-card-image">
+                    <img src="assets/project-uiux.png" alt="UI/UX Design Project" loading="lazy">
+                    <div class="work-card-overlay">
+                        <span class="overlay-text">View Project</span>
+                    </div>
+                </div>
+                <div class="work-card-info">
+                    <div class="work-card-tags">
+                        <span>UI/UX</span>
+                        <span>Healthcare</span>
+                        <span>Mobile</span>
+                    </div>
+                    <h3 class="work-card-title">Lifepoint EMR Platform</h3>
+                    <p class="work-card-desc">End-to-end UI/UX design for a cloud-based Electronic Medical Record and telemedicine platform.</p>
+                </div>
+            </article>
+            <article class="work-card" data-reveal data-category="uiux" id="workCard5">
+                <div class="work-card-image">
+                    <img src="assets/project-blockchain.png" alt="Blockchain-Based Identity Verification System" loading="lazy">
+                    <div class="work-card-overlay">
+                        <span class="overlay-text">View Project</span>
+                    </div>
+                </div>
+                <div class="work-card-info">
+                    <div class="work-card-tags">
+                        <span>UI/UX</span>
+                        <span>Blockchain</span>
+                        <span>Security</span>
+                    </div>
+                    <h3 class="work-card-title">Blockchain Identity System</h3>
+                    <p class="work-card-desc">End-to-end UI/UX strategy and visual design for a decentralized digital identity verification platform, delivering secure and intuitive user flows.</p>
+                </div>
+            </article>
+            <article class="work-card" data-reveal data-category="engineering" id="workCard6">
+                <div class="work-card-image">
+                    <img src="assets/project-solar.png" alt="100KW Hybrid Solar Set-Up" loading="lazy">
+                    <div class="work-card-overlay">
+                        <span class="overlay-text">View Project</span>
+                    </div>
+                </div>
+                <div class="work-card-info">
+                    <div class="work-card-tags">
+                        <span>Engineering</span>
+                        <span>Clean Energy</span>
+                        <span>Power Systems</span>
+                    </div>
+                    <h3 class="work-card-title">100KW Hybrid Solar Installation</h3>
+                    <p class="work-card-desc">Designed and deployed a 100kVA hybrid solar system integrating solar PV arrays, battery storage, and grid backup for a major residential community.</p>
+                </div>
+            </article>
+            <article class="work-card" data-reveal data-category="digital" id="workCard4">
+                <div class="work-card-image">
+                    <img src="assets/project-social.png" alt="Social Media Design Project" loading="lazy">
+                    <div class="work-card-overlay">
+                        <span class="overlay-text">View Project</span>
+                    </div>
+                </div>
+                <div class="work-card-info">
+                    <div class="work-card-tags">
+                        <span>Social Media</span>
+                        <span>Digital</span>
+                        <span>Marketing</span>
+                    </div>
+                    <h3 class="work-card-title">Digital Campaign Design</h3>
+                    <p class="work-card-desc">Comprehensive social media design systems — templates, stories, and campaign visuals that amplify brand presence.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-label" data-reveal>
+                <span class="label-index">03</span>
+                <span class="label-line"></span>
+                <span class="label-text">Experience</span>
+            </div>
+            <div class="experience-header">
+                <h2 class="section-title" data-reveal>Where I've<br><span class="accent">Made Impact</span></h2>
+                <div class="experience-tabs" data-reveal>
+                    <button class="exp-tab-btn active" data-tab="design">Design & Product</button>
+                    <button class="exp-tab-btn" data-tab="engineering">Engineering & Research</button>
+                </div>
+            </div>
+
+            <!-- Design & Product Timeline -->
+            <div class="timeline active" id="timeline-design">
+                <div class="timeline-item" data-reveal id="expItem1">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Optimus Pro</h3>
+                            <span class="timeline-role">Specialist, Systems & Solutions (Technical & IT)</span>
+                        </div>
+                        <span class="timeline-date">Feb 2026 — Present | Abuja, Nigeria</span>
+                        <ul class="timeline-bullets">
+                            <li>Led the design and implementation of user-centered digital solutions that streamlined engineering, project management, and internal business workflows.</li>
+                            <li>Designed wireframes, user flows, interactive prototypes, and high-fidelity UI designs for internal systems and client-facing digital products using Figma.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-reveal id="expItem2">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Trorva Software Company</h3>
+                            <span class="timeline-role">UI/UX Designer / Graphic Designer</span>
+                        </div>
+                        <span class="timeline-date">Jan 2025 — Present | Remote</span>
+                        <ul class="timeline-bullets">
+                            <li>Designed intuitive user interfaces and user experiences for web and mobile applications across healthcare, agriculture, fintech, and enterprise software projects.</li>
+                            <li>Collaborated with product managers, software engineers, and stakeholders to translate business requirements into user-centered design solutions.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-reveal id="expItem3">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>WakaFoods NG</h3>
+                            <span class="timeline-role">Product Manager / Brand Strategist</span>
+                        </div>
+                        <span class="timeline-date">Jul 2025 — Present | Hybrid</span>
+                        <ul class="timeline-bullets">
+                            <li>Led the product strategy, roadmap, and execution for WakaFoods' food delivery ecosystem, serving customers, restaurants, and delivery riders across mobile and web platforms.</li>
+                            <li>Directed collaboration between marketing, customer support, engineering, and finance to drive user acquisition and market penetration.</li>
+                            <li>Collaborated with engineering, UI/UX, operations, and marketing teams to define product requirements and successfully launch customer-focused features.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-reveal id="expItem5">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Sa’l Anwara’l Ju’Mai Consultaire Limited</h3>
+                            <span class="timeline-role">Full-Stack Dev / Team Lead</span>
+                        </div>
+                        <span class="timeline-date">Dec 2025 | Abuja, Nigeria</span>
+                        <ul class="timeline-bullets">
+                            <li>Led the end-to-end UX strategy and product design for Nigeria's first GIS-enabled Farm Management Platform, delivering intuitive digital experiences for farmers, agribusinesses, and project administrators.</li>
+                            <li>Architected scalable software modules that streamlined resource allocation and real-time decision-making for smallholder farming networks.</li>
+                            <li>Designed user journeys, information architecture, wireframes, interactive prototypes, and high-fidelity interfaces using Figma to improve usability and accessibility.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-reveal id="expItem4">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Lifepoint Medical Centre</h3>
+                            <span class="timeline-role">UI/UX / Product Manager</span>
+                        </div>
+                        <span class="timeline-date">Sep 2024 | Abuja, Nigeria</span>
+                        <ul class="timeline-bullets">
+                            <li>Led the end-to-end product strategy, UI/UX design, and feature delivery for a cloud-based Electronic Medical Record (EMR) and telemedicine platform serving patients, clinicians, and hospital administrators.</li>
+                            <li>Defined the product roadmap by collaborating with healthcare stakeholders, software engineers, and business teams to prioritize features aligned with clinical workflows and organizational objectives.</li>
+                            <li>Conducted user research, workflow analysis, and stakeholder interviews to identify operational challenges and translate them into user-centered product requirements.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Engineering & Research Timeline -->
+            <div class="timeline" id="timeline-engineering">
+                <div class="timeline-item" data-reveal id="expItemEng1">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>100KW Hybrid Solar Set-Up</h3>
+                            <span class="timeline-role">Lead Engineer / Contractor</span>
+                        </div>
+                        <span class="timeline-date">Mar 2026 | Abuja, Nigeria</span>
+                        <ul class="timeline-bullets">
+                            <li>Successfully deployed a 100kVA hybrid solar system to provide stable, sustainable, and high-capacity clean energy for a major residential project (Eco-Homes).</li>
+                            <li>Engineered the integration of multi-source power systems, combining solar PV arrays, commercial battery storage, and grid backup for seamless energy transitions.</li>
+                            <li>Conducted rigorous load assessments and system testing to maximize power generation efficiency, reduce energy overhead, and guarantee zero-downtime operations.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-reveal id="expItemEng2">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Ministry of Works, Ilorin</h3>
+                            <span class="timeline-role">Mechanical Engineering Intern</span>
+                        </div>
+                        <span class="timeline-date">Sep 2024 — Dec 2024 | Nigeria</span>
+                        <ul class="timeline-bullets">
+                            <li>Assisted engineers and technicians in the inspection, servicing, and preventive maintenance of mechanical equipment and public infrastructure systems.</li>
+                            <li>Participated in equipment troubleshooting, fault diagnosis, and repair activities to improve system reliability and operational performance.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-reveal id="expItemEng3">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Nigerian Stored Products Research Institute (NSPRI)</h3>
+                            <span class="timeline-role">Research & Laboratory Intern</span>
+                        </div>
+                        <span class="timeline-date">Jun 2024 — Sep 2024 | Nigeria</span>
+                        <ul class="timeline-bullets">
+                            <li>Assisted researchers in conducting laboratory experiments and scientific investigations focused on the preservation, storage, and quality assessment of agricultural products.</li>
+                            <li>Performed sample preparation, laboratory testing, data collection, and documentation in accordance with established research protocols.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-label" data-reveal>
+                <span class="label-index">04</span>
+                <span class="label-line"></span>
+                <span class="label-text">Skills & Tools</span>
+            </div>
+            <h2 class="section-title" data-reveal>My Creative<br><span class="accent">Arsenal</span></h2>
+            <div class="skills-grid">
+                <div class="skill-category" data-reveal id="skillCat1">
+                    <h3 class="skill-category-title">Design Tools</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill">Adobe Photoshop</span>
+                        <span class="skill-pill">Adobe Illustrator</span>
+                        <span class="skill-pill">Adobe InDesign</span>
+                        <span class="skill-pill">Figma</span>
+                        <span class="skill-pill">CorelDRAW</span>
+                        <span class="skill-pill">Canva</span>
+                        <span class="skill-pill">Adobe Creative Cloud</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-reveal id="skillCat2">
+                    <h3 class="skill-category-title">Design Expertise</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill">Typography</span>
+                        <span class="skill-pill">Branding</span>
+                        <span class="skill-pill">Logo Design</span>
+                        <span class="skill-pill">Print Design</span>
+                        <span class="skill-pill">Packaging Design</span>
+                        <span class="skill-pill">Photo Manipulation</span>
+                        <span class="skill-pill">Color Theory</span>
+                        <span class="skill-pill">Visual Communication</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-reveal id="skillCat3">
+                    <h3 class="skill-category-title">Strategic Skills</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill">Brand Identity</span>
+                        <span class="skill-pill">Creative Direction</span>
+                        <span class="skill-pill">Marketing Design</span>
+                        <span class="skill-pill">Design Systems</span>
+                        <span class="skill-pill">Layout Design</span>
+                        <span class="skill-pill">Infographics</span>
+                        <span class="skill-pill">Client Communication</span>
+                        <span class="skill-pill">Social Media Design</span>
+                    </div>
+                </div>
+                <!-- Closed skills grid without skillCat4 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-label" data-reveal>
+                <span class="label-index">05</span>
+                <span class="label-line"></span>
+                <span class="label-text">Education & Research</span>
+            </div>
+            <h2 class="section-title" data-reveal>Academic &<br><span class="accent">Research Foundation</span></h2>
+            
+            <div class="education-grid">
+                <!-- Academic Degrees -->
+                <div class="education-block" data-reveal>
+                    <h3 class="edu-block-title">Academic Degrees</h3>
+                    
+                    <div class="edu-detail-card">
+                        <div class="edu-detail-header">
+                            <span class="edu-degree">B.Eng in Mechanical Engineering</span>
+                            <span class="edu-gpa">GPA: 3.39</span>
+                        </div>
+                        <span class="edu-school">Federal University of Technology, Minna (FUTMINNA)</span>
+                        <span class="edu-year">Nov 2019 — Dec 2025</span>
+                        
+                        <div class="edu-coursework">
+                            <h4>Key Coursework:</h4>
+                            <p>Engineering Mechanics, Machine Design, Engineering Drawing & CAD</p>
+                        </div>
+                        
+                        <div class="edu-project">
+                            <h4>Research Project:</h4>
+                            <p>Development of an experimental setup for studying 2-phase flow in pipelines.</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-detail-card">
+                        <div class="edu-detail-header">
+                            <span class="edu-degree">Master of Business Administration (MBA)</span>
+                            <span class="edu-gpa text-muted">In Review</span>
+                        </div>
+                        <span class="edu-school">Miva Open University, Abuja</span>
+                        <span class="edu-year">Aug 2026 — Present</span>
+                    </div>
+                </div>
+
+                <!-- Research & Professional Specialization -->
+                <div class="education-block" data-reveal>
+                    <h3 class="edu-block-title">Post-Baccalaureate & Specializations</h3>
+                    
+                    <div class="edu-detail-card">
+                        <div class="edu-detail-header">
+                            <span class="edu-degree">Research — Elements of AI</span>
+                            <span class="edu-gpa">Specialization</span>
+                        </div>
+                        <span class="edu-school">University of Helsinki & Minna Learn</span>
+                        <span class="edu-year">Jan 2023</span>
+                        
+                        <div class="edu-coursework">
+                            <h4>Coursework:</h4>
+                            <p>Artificial Intelligence Fundamentals, Machine Learning Concepts, Neural Networks, Data Ethics, Algorithmic Decision-Making, AI in Business, Natural Language Processing (NLP)</p>
+                        </div>
+                        
+                        <div class="edu-project">
+                            <h4>Ethics Research Project:</h4>
+                            <p>Exploring the Ethical & Practical Implications of AI in Decision-Making — Investigated bias mitigation in AI models and developed a framework for responsible implementation.</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-detail-card">
+                        <div class="edu-detail-header">
+                            <span class="edu-degree">UI/UX & Program Design</span>
+                            <span class="edu-gpa">Specialization</span>
+                        </div>
+                        <span class="edu-school">Code Campus International</span>
+                        <span class="edu-year">Jan 2022</span>
+                        
+                        <div class="edu-coursework">
+                            <h4>Coursework:</h4>
+                            <p>User Interface Design, Interaction Design, Typography, Color Theory, Wireframing & Prototyping, Usability Testing, Mobile & Responsive Web Design</p>
+                        </div>
+                        
+                        <div class="edu-project">
+                            <h4>Capstone Project:</h4>
+                            <p>Built a comprehensive patient telemedicine mobile application.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-label" data-reveal>
+                <span class="label-index">06</span>
+                <span class="label-line"></span>
+                <span class="label-text">Contact</span>
+            </div>
+            <div class="contact-content">
+                <h2 class="contact-title" data-reveal>Let's create<br>something <span class="accent">remarkable</span><span class="accent">.</span></h2>
+                <p class="contact-subtitle" data-reveal>Have a project in mind? Let's talk about how I can bring your vision to life.</p>
+                <div class="contact-links" data-reveal>
+                    <a href="mailto:ajiboyesamuel133@gmail.com" class="contact-link" id="contactEmail">
+                        <span class="contact-link-label">Email</span>
+                        <span class="contact-link-value">ajiboyesamuel133@gmail.com</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </a>
+                    <a href="tel:09030656949" class="contact-link" id="contactPhone">
+                        <span class="contact-link-label">Phone</span>
+                        <span class="contact-link-value">0903-065-6949</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com" class="contact-link" target="_blank" id="contactLinkedin">
+                        <span class="contact-link-label">LinkedIn</span>
+                        <span class="contact-link-value">Adebowale Samuel Ajiboye</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="contact-certifications" data-reveal>
+                    <span class="cert-badge">ACP Certified</span>
+                    <span class="cert-badge">ACE Certified</span>
+                    <span class="cert-badge">IAPM Fellow</span>
+                    <span class="cert-badge">PMP®</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span class="footer-copy">© 2026 Adebowale Samuel Ajiboye. All rights reserved.</span>
+            <a href="#hero" class="footer-back-top" id="backToTop">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 19V5M5 12l7-7 7 7"/>
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
